@@ -1,0 +1,168 @@
+﻿
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>سرويس ربات م حرفه اي</title>
+    
+    <style>
+        /* --- تنظيمات عمومي --- */
+        body {
+            font-family: 'Tahoma', sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+        }
+
+        h1 { text-align: center; color: #2c3e50; }
+        h2 { text-align: center; color: #34495e; margin-top: 40px; }
+
+        /* --- بخش ويژگيها (Features) --- */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        /* اينجا کلاس feature-item تعريف شده است */
+        .feature-item {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            width: 20%; /* عرض هر آيتم */
+            text-align: center;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-item h3 {
+            color: #e67e22;
+
+            font-size: 1.1em;
+        }
+
+        /* --- بخش جدول قيمت (Price Table) --- */
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .price-table th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+        }
+
+        .price-table td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .price-table tr:hover {
+            background-color: #e1f5fe;
+        }
+
+        /* کلاسهاي رنگي براي قيمتها */
+        .price-up { color: #27ae60; font-weight: bold; }
+        .price-down { color: #e74c3c; font-weight: bold; }
+
+        /* --- بخش دکمهها (Buttons) --- */
+        /* اينجا کلاس cta-button تعريف شده است */
+        .cta-button {
+            display: block;
+            width: 220px;
+            margin: 40px auto;
+
+            padding: 15px;
+            background-color: #e67e22;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #d35400;
+        }
+
+        /* کلاس دکمههاي داخل جدول */
+        .buy-btn {
+            padding: 5px 15px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.8em;
+        }
+
+        footer { text-align: center; margin-top: 40px; color: #bdc3c7; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>پنل مديريت ربات هوشمند</h1>
+            <p style="text-align:center;">دسترسي سريع به داده ها و تحليل بازار</p>
+        </header>
+
+        <!-- بخش ويژگيها: حالا کلاسها در HTML استفاده شدهاند -->
+        <section class="features">
+            <div class="feature-item">
+                <h3>سرعت بالا</h3>
+
+                <p>اتصال مستقيم</p>
+            </div>
+            <div class="feature-item">
+                <h3>امنيت</h3>
+                <p>ديتابيس اکسس</p>
+            </div>
+            <div class="feature-item">
+                <h3>دقت</h3>
+                <p>استراتژي SMA</p>
+            </div>
+            <div class="feature-item">
+                <h3>ريسک</h3>
+                <p>Stop Loss خودکار</p>
+            </div>
+        </section>
+<a href="erbma.html" class="cta-button"><br>همین الان درخواست خود <br>را ثبت کنید <br>ارسال پيام در pagrubika@
+
+https://rubika.ir/pagrubika</a>
+
+        <footer>
+            <p>&copy; ???? - طراحي شده براي معامله گران حرفه اي</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
